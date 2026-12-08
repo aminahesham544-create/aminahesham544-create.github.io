@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport"
+content="width=device-width, initial-scale=1.0">
+<title>Amina Hesham | Portfolio</title>
+<style>
+body {
+  font-family: sans-serif;
+  background: #0f172a;
+  color: #f8fafc;
+  line-height: 1.6;
+  max-width: 750px;
+  margin: auto;
+  padding: 20px;
+}
+h1, h2, h3 { color: #38bdf8; }
+.card {
+  background: #1e293b;
+  padding: 18px;
+  border-radius: 10px;
+  margin-bottom: 18px;
+  border: 1px solid #334155;
+}
+.avatar {
+  width: 110px;
+  height: 110px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid #38bdf8;
+}
+.btn {
+  display: inline-block;
+  background: #38bdf8;
+  color: #0f172a;
+  padding: 8px 16px;
+  border-radius: 6px;
+  text-decoration: none;
+  font-weight: bold;
+  margin: 5px 5px 5px 0;
+}
+a { color: #38bdf8; }
+</style>
+</head>
+<body>
+
+<div class="card" style="text-align:center;">
+  <img src="image_7214b7c0.jpg"
+       alt="Amina Hesham"
+       class="avatar">
+  <h1>Amina Hesham Saeed</h1>
+  <p>
+    Computers & Information Technology<br>
+    Innovation University (First Year)
+  </p>
+  <a href="#" class="btn li-link"
+     target="_blank">LinkedIn Profile</a>
+  <a href="#" class="btn gh-link"
+     target="_blank">GitHub Profile</a>
+</div>
+
+<h2>Projects</h2>
+
+<div class="card">
+  <h3>Smart Plant Irrigation System</h3>
+  <p><em>Physics & Embedded Systems</em></p>
+  <p>
+    Automated irrigation using Arduino UNO,
+    soil moisture sensor, relay, and pump
+    programmed in C++.
+  </p>
+  <a href="#" class="gh-link"
+     target="_blank">View on GitHub →</a>
+</div>
+
+<div class="card">
+  <h3>Intro to Programming Project</h3>
+  <p><em>Computer Science • In Progress</em></p>
+  <p>
+    Software application applying core
+    programming and problem-solving.
+  </p>
+  <a href="#" class="gh-link"
+     target="_blank">View on GitHub →</a>
+</div>
+
+<h2>Certificates & Skills</h2>
+<div class="card">
+  <h3>Cisco Networking Academy (2026)</h3>
+  <p>Computer Hardware Basics & IT.</p>
+  <ul>
+    <li>C++ & Python Fundamentals</li>
+    <li>Arduino & Sensors</li>
+    <li>HTML, CSS, Git & GitHub</li>
+  </ul>
+</div>
+
+<script>
+const l1 = "https://www.linkedin.";
+const l2 = "com/in/amina-hesham-927a9044b";
+const g1 = "https://github.";
+const g2 = "com/aminahesham544-create";
+document.querySelectorAll(".li-link")
+  .forEach(a => a.href = l1 + l2);
+document.querySelectorAll(".gh-link")
+  .forEach(a => a.href = g1 + g2);
+</script>
+
+</body>
+</html>
